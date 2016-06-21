@@ -1,4 +1,4 @@
-Welcome to the saphy wiki! Changed your wiki
+Welcome to the saphy wiki!
 
 **Saphy Team Tasklist**
 ***
